@@ -13,6 +13,7 @@ A scout maps your app, testers use it the way real people do, a verifier double-
 <a href="#other-agents"><img alt="Gemini CLI skill" src="https://img.shields.io/badge/Gemini%20CLI-skill-4285F4?logo=googlegemini&logoColor=white"></a>
 <a href="#other-agents"><img alt="Antigravity skill" src="https://img.shields.io/badge/Antigravity-skill-3F6FE0"></a>
 <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-16A34A"></a>
+<a href="https://skills.sh/rohanvijaykumar/enhance-qa/enhance-qa"><img alt="Listed on skills.sh" src="https://img.shields.io/badge/skills.sh-listed-000000?logo=vercel&logoColor=white"></a>
 <a href="https://www.skillsdirectory.com/skills/rohanvijaykumar-enhance-qa"><img alt="Security: A — Skills Directory" src="https://www.skillsdirectory.com/api/skills/rohanvijaykumar-enhance-qa/badge"></a>
 
 <a href="#how-it-works"><b>How it works</b></a>&emsp;<a href="#works-with-any-kind-of-app"><b>Any kind of app</b></a>&emsp;<a href="#get-started"><b>Get started</b></a>&emsp;<a href="#what-you-get"><b>What you get</b></a>&emsp;<a href="#results"><b>Results</b></a>&emsp;<a href="#faq"><b>FAQ</b></a>
